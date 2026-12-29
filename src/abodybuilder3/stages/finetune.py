@@ -37,7 +37,7 @@ class FineTuneCallback(Callback):
         if not self.used:
             pl_module.finetune = True
 
-            # fix learning rate and turn of schedular
+            # fix learning rate and turn off scheduler
             if self.turn_off_scheduler:
                 trainer.optimizers[0].param_groups[0]["lr"] = self.learning_rate
                 trainer.strategy.lr_scheduler_configs = []

@@ -60,13 +60,13 @@ def filter_df_from_summary_df(
         value of the z-score is above this value filter the structure. Defaults to 3.0.
         cdrh3_length_cutoff (int, optional): filter structures with cdrh3 loops above
         this value. Defaults to 30.
-        total_cdr_lenght_cutoff (int, optional): filter structures where sum of cdr
+        total_cdr_length_cutoff (int, optional): filter structures where sum of cdr
         lengths are above this value. Defaults to 68.
         rare_species_cutoff (int, optional): filter out structures if it belongs to a
         species with less than rare_species_cutoff entries in sabdab. Defaults to 15.
 
     Returns:
-        pd.DataFrame: A dataframe with various boolean columns and an exclude columns.
+        pd.DataFrame: A dataframe with various boolean columns and an exclude column.
         The index is the same as summary_df.
     """
 

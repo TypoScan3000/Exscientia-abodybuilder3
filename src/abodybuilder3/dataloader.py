@@ -73,7 +73,7 @@ class ABDataset(Dataset):
         datapoint is a dict containing:
             aatype - [n,] tensor of ints for the amino acid (including unknown)
             is_heavy - [n,] tensor of ints where 1 is heavy chain and 0 is light chain.
-            residue_index - [n,] tensor of ints assinging integer to each residue
+            residue_index - [n,] tensor of ints assigning integer to each residue
 
         rel_pos_dim: integer determining edge feature dimension
 

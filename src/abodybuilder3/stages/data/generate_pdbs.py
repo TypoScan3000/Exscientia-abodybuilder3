@@ -1,5 +1,5 @@
 """
-Generates a JSON file of pdbs used in dataset. The data is chunked so the rest of the data preprocessing pipeline (hpc_scripts/data/generate_data.py) easy to parallelise.
+Generates a JSON file of pdbs used in dataset. The data is chunked so the rest of the data preprocessing pipeline (hpc_scripts/data/generate_data.py) is easy to parallelise.
 
 Files will be saved in the following structure
 

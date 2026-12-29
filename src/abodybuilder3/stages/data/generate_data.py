@@ -14,7 +14,7 @@ The first, extract_chain_information, extracts data from raw PDB files.
 The second, add_sequence_and_aatype, adds the following information from the sequence_3_letters.
 
     sequence: a string of length n of 1 letter codes (X for non standard)
-    aatype: torch.tensor (n,) integer encoding of the seqeunce (X is 20)
+    aatype: torch.tensor (n,) integer encoding of the sequence (X is 20)
 
 The third uses openfold to add information based on the above. We further break this down into a number of transforms.
 
@@ -36,7 +36,7 @@ The third uses openfold to add information based on the above. We further break 
     outputs:
         atom14_gt_exists: torch.tensor(n, 14) mask for which atom14 coords are used
         atom14_gt_positions: torch.tensor(n, 14, 3) atom14 coordinates
-        atom14_alt_gt_exists: torch.tensor(n, 14) mask for which atom14 alterative coords are used
+        atom14_alt_gt_exists: torch.tensor(n, 14) mask for which atom14 alternative coords are used
         atom14_alt_gt_positions: torch.tensor(n, 14, 3) alternative atom14 coordinates
         atom14_atom_is_ambiguous:  torch.tensor(n, 14) mask indicating whether an atom has an alt coordinate
 
@@ -160,15 +160,15 @@ def extract_chain_information(
 
     Returns:
         A dictionary containing:
-            seq_mask: an torch tensor of shape (n, ) where 0 indicates if we want to
+            seq_mask: a torch tensor of shape (n, ) where 0 indicates if we want to
             ignore a residue (e.g. because it is a water) or because the structural
             information is not present.
 
-            all_atom_positions: an torch tensor of shape (n, 37, 3) containing atom37 coordinates
+            all_atom_positions: a torch tensor of shape (n, 37, 3) containing atom37 coordinates
 
-            all_atom_mask: an torch tensor of shape (n, 37) containing a 1 if that atom37 coordinate is used.
+            all_atom_mask: a torch tensor of shape (n, 37) containing a 1 if that atom37 coordinate is used.
 
-            cdr_mask: an torch tensor of shape (n, ) which is 1 if the residue is in a CDR region.
+            cdr_mask: a torch tensor of shape (n, ) which is 1 if the residue is in a CDR region.
 
             sequence_3_letters: a list of 3-letter amino acid codes.
 

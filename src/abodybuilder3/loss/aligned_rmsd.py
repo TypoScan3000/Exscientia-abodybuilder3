@@ -78,7 +78,7 @@ def batch_align(x: torch.Tensor, y: torch.Tensor, mask: torch.Tensor) -> torch.T
     Args:
         x (torch.Tensor): A tensor shape (B, n, 3)
         y (torch.Tensor): A tensor shape (B, n, 3)
-        mask (torch.Tensor): A mask of shape (B, n) were mask[i, j]=1 indicates the presence of a point in sample i at location j of both sequences.
+        mask (torch.Tensor): A mask of shape (B, n) where mask[i, j]=1 indicates the presence of a point in sample i at location j of both sequences.
 
     Returns:
         torch.Tensor: a rototranslated x aligned to y.

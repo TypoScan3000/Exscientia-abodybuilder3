@@ -210,7 +210,7 @@ def main(
             except:
                 fv_df_row.extend([None] * 4)
 
-            # number of missing residies in the CDR and Fw regions
+            # number of missing residues in the CDR and Fw regions
             try:
                 missing_residues = [res for res in fv.get_residues() if res.is_missing]
 
